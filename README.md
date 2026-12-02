@@ -1,8 +1,8 @@
 # EXPERIMENT NO. 6 – CHARACTERISTICS OF LVDT
 
-| **Name:** | | **Reg. No.:** | |
+| **Name:** |P.jagadeep | **Reg. No.:** |26000155 |
 |---|---|---|---|
-| **Date:** | | **Batch / Section:** | |
+| **Date:** |30-11-2026 | **Batch / Section:** |2026-2030 |
 
 ---
 
