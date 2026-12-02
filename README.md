@@ -72,7 +72,7 @@ In practice, a small residual voltage is observed at the null position due to ca
 
 ## OBSERVATION TABLE
 
-**Input voltage Vin = ______ V      Frequency f = ______ Hz      Null voltage = ______ V**
+**Input voltage Vin = 5 V      Frequency f = 1000 Hz      Null voltage = 0 V**
 
 ### A. Positive displacement of core
 
