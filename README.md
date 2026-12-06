@@ -49,7 +49,6 @@ In practice, a small residual voltage is observed at the null position due to ca
 
 <img width="737" height="727" alt="image" src="https://github.com/user-attachments/assets/347b8b07-e24e-4b54-a0bc-1e543ad6edf4" />
 
-
 **Figure 1:** LVDT – construction and circuit diagram
 
 ## SIMULATION USING VIRTUAL LAB
@@ -71,6 +70,7 @@ In practice, a small residual voltage is observed at the null position due to ca
 **Figure 3:** Virtual Lab – negative displacement of core
 
 ## OBSERVATION TABLE
+
 
 **Input voltage Vin = 5 V      Frequency f = 1000 Hz      Null voltage = 0 V**
 
